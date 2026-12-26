@@ -1,3 +1,32 @@
+**English** &nbsp; / &nbsp; [Español](README.es.md)
+
+<h1 align="center">DHCP server trust boundaries</h1>
+
+A valid lease should come from the intended server and include the expected gateway and DNS settings. Compare a client renewal with the approved server path.
+
+## Verification record
+
+Use this worksheet alongside the original lab in your own isolated network. Keep the switch, VLAN and observation period consistent between measurements.
+
+| Observation | Baseline | After the control | Evidence |
+|---|---|---|---|
+| Server identifier | | | |
+| Gateway and DNS | | | |
+| Trusted path | | | |
+| Renewal result | | | |
+
+Account for any legitimate relay. The first visible hop and the logical DHCP server need not have the same address.
+
+[Download the CSV worksheet](docs/observations.csv) · [Cisco](https://www.cisco.com/c/en/us/td/docs/switches/lan/csbss/CBS220/CLI-Guide/b_220CLI/ip_dhcp_snooping_commands.pdf#page=8)
+
+---
+
+[MIT](LICENSE) for original contributions by Michael Robles. Third-party code, brands and assets retain their own terms.
+
+---
+
+<a id="original"></a>
+
 # Ataque DHCP Spoofing
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
